@@ -23,7 +23,7 @@ def create_app():
             "knowledge": {
                 "company": {
                     "name": "Easy App Code",
-                    "description": "Desarrollo web, herramientas digitales y automatizacion.",
+                    "description": "Desarrollo web, herramientas digitales y automatizaci\u00f3n.",
                     "address": "",
                     "email": "",
                     "phone": "",
@@ -54,7 +54,7 @@ def create_app():
                             "ayuda", "informacion",
                         ],
                         "answers": {
-                            "es": "En Easy App Code desarrollamos paginas web, "
+                            "es": "En Easy App Code desarrollamos p\u00e1ginas web, "
                                   "herramientas digitales y automatizaciones. "
                                   "Puedes preguntarme por FlowForge, SaleForge TPV, "
                                   "TalentForge o FieldForge.",
@@ -66,7 +66,7 @@ def create_app():
                         "answers": {
                             "es": "FlowForge permite crear asistentes para responder "
                                   "preguntas y guiar a los clientes. Este chat es "
-                                  "una demostracion de su canal web.",
+                                  "una demostraci\u00f3n de su canal web.",
                         },
                     },
                     "saleforge": {
@@ -83,7 +83,7 @@ def create_app():
                         "keywords": ["talentforge", "colegio", "alumnos", "empleo"],
                         "answers": {
                             "es": "TalentForge conecta alumnado, centros educativos "
-                                  "y empresas mediante curriculums y ofertas de empleo. "
+                                  "y empresas mediante curr\u00edculums y ofertas de empleo. "
                                   "Prueba su demo en https://demo-colegio.easyappcode.com/",
                         },
                     },
@@ -91,16 +91,16 @@ def create_app():
                         "question": "\u00bfQue es FieldForge?",
                         "keywords": ["fieldforge", "trabajo de campo"],
                         "answers": {
-                            "es": "FieldForge esta orientado a la coordinacion "
+                            "es": "FieldForge est\u00e1 orientado a la coordinaci\u00f3n "
                                   "y seguimiento del trabajo de campo. Consulta "
                                   "con Easy App Code las necesidades de tu equipo.",
                         },
                     },
                     "web": {
-                        "question": "\u00bfDesarrollais paginas web?",
+                        "question": "\u00bfDesarrollais p\u00e1ginas web?",
                         "keywords": ["pagina web", "paginas web", "sitio web", "desarrollo web"],
                         "answers": {
-                            "es": "Si. Easy App Code desarrolla paginas web "
+                            "es": "S\u00ed. Easy App Code desarrolla p\u00e1ginas web "
                                   "y herramientas adaptadas a cada proyecto.",
                         },
                     },
@@ -116,9 +116,9 @@ def create_app():
                 },
                 "human_transfer": {
                     "response": {
-                        "es": "En una instalacion real podrias solicitar atencion "
+                        "es": "En una instalaci\u00f3n real podrias solicitar atenci\u00f3n "
                               "del equipo de Easy App Code. Esta demo simula "
-                              "la derivacion y no envia ninguna solicitud.",
+                              "la derivaci\u00f3n y no env\u00eda ninguna solicitud.",
                         "en": "This demo simulates a handoff. "
                               "No contact request has been sent.",
                     },
